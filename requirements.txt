@@ -1,0 +1,24 @@
+# Flask and extensions
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Cors==4.0.0
+
+# WhatsApp Web Automation
+selenium==4.27.1
+webdriver-manager==4.0.2
+
+# Database
+SQLAlchemy==2.0.35
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Email
+email-validator==2.1.0
+
+# Date/Time handling
+python-dateutil==2.8.2
+
+# HTTP requests
+requests==2.31.0
+
